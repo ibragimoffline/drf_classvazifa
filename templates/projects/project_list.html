@@ -1,0 +1,12 @@
+<h1>Project List</h1>
+<a href="{% url 'project-create' %}">Add Project</a>
+
+<ul>
+  {% for project in projects %}
+    <li>
+      <a href="{% url 'project-detail' project.pk %}">{{ project.name }}</a>
+    </li>
+  {% empty %}
+    <li>No projects</li>
+  {% endfor %}
+</ul>

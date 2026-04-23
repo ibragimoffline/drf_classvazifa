@@ -1,0 +1,12 @@
+<h1>List</h1>
+<a href="{% url 'task-create' %}">Qo'shish</a>
+
+<ul>
+  {% for task in tasks %}
+    <li>
+      <a href="{% url 'task-detail' task.pk %}">{{ task.title }}</a>
+    </li>
+  {% empty %}
+    <li>Ma'lumot yo'q</li>
+  {% endfor %}
+</ul>

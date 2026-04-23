@@ -1,0 +1,9 @@
+<h1>O'chirish</h1>
+<p>Rostdan ham "{{ object.title }}" ni o'chirmoqchimisiz?</p>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Ha</button>
+</form>
+
+<a href="{% url 'task-list' %}">Bekor qilish</a>
